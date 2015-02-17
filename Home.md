@@ -5,7 +5,7 @@
 This is a set of handy classes for use with Mockito.  Right now it helps with two things:
 
 * Mocking the reception of UDP packets
-* Interrupting threads once certain calls to mocks have been made
+* Stubbing thread interruption
 
 More will likely come in the future.
 
